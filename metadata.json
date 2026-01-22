@@ -1,0 +1,5 @@
+{
+  "name": "PurePaste - Plain Text Converter",
+  "description": "A minimal code-editor style tool that strips formatting from any text you paste, giving you clean plain text instantly.",
+  "requestFramePermissions": []
+}
